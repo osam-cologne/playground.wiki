@@ -16,5 +16,6 @@
 
 * Mix Tips - Compression in Mixbus (v2,3,4) <https://www.youtube.com/watch?v=Sa3-ibczoK4>
 
-Harrison Mixbus Tutorial Videos
-https://www.youtube.com/watch?v=83lsyy0ztKU&list=PLkFvUK4QJTQc2G9wojtXuvrbZIZYBNht-
+# Overall
+
+* Harrison Mixbus Tutorial Videos <https://www.youtube.com/watch?v=83lsyy0ztKU&list=PLkFvUK4QJTQc2G9wojtXuvrbZIZYBNht->
